@@ -227,4 +227,4 @@ desktop.ini
 
 # Archivos de configuración local
 local-config.json
-.env.local 
+.env.local node_modules/
